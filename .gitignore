@@ -20,3 +20,5 @@ models/*
 .vscode/
 .DS_Store
 Thumbs.db
+!models/training_metrics.json
+!data/processed/restock_recommendations_sample.csv

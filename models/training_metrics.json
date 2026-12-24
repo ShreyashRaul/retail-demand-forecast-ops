@@ -1,0 +1,60 @@
+{
+  "n_rows": 54120,
+  "n_features": 39,
+  "n_splits": 4,
+  "mean_naive_rmsle": 0.7162298746407032,
+  "mean_naive_wape": 0.17735492740958433,
+  "mean_lgbm_rmsle": 0.5442540973733828,
+  "mean_lgbm_wape": 0.1530798765445013,
+  "mean_lgbm_mae": 536.6562104662759,
+  "folds": [
+    {
+      "fold": 1,
+      "val_start": "2015-08-27",
+      "val_end": "2016-02-22",
+      "val_rows": 10800,
+      "naive_rmsle": 1.1668362617492676,
+      "naive_wape": 0.19370449294048364,
+      "lgbm_rmsle": 0.8326244840834375,
+      "lgbm_wape": 0.1711111493282796,
+      "lgbm_mae": 586.8401642897329,
+      "best_iteration": 59
+    },
+    {
+      "fold": 2,
+      "val_start": "2016-02-23",
+      "val_end": "2016-08-20",
+      "val_rows": 10800,
+      "naive_rmsle": 0.2143579125404358,
+      "naive_wape": 0.15955813887094858,
+      "lgbm_rmsle": 0.3206181259891198,
+      "lgbm_wape": 0.14886637321550802,
+      "lgbm_mae": 489.4885951591797,
+      "best_iteration": 56
+    },
+    {
+      "fold": 3,
+      "val_start": "2016-08-21",
+      "val_end": "2017-02-16",
+      "val_rows": 10800,
+      "naive_rmsle": 1.240479588508606,
+      "naive_wape": 0.20121535986095784,
+      "lgbm_rmsle": 0.8534737679227284,
+      "lgbm_wape": 0.17973208529694093,
+      "lgbm_mae": 659.3573638024449,
+      "best_iteration": 60
+    },
+    {
+      "fold": 4,
+      "val_start": "2017-02-17",
+      "val_end": "2017-08-15",
+      "val_rows": 10800,
+      "naive_rmsle": 0.24324573576450348,
+      "naive_wape": 0.15494171796594727,
+      "lgbm_rmsle": 0.17030001149824567,
+      "lgbm_wape": 0.11260989833727668,
+      "lgbm_mae": 410.93871861374595,
+      "best_iteration": 326
+    }
+  ]
+}
