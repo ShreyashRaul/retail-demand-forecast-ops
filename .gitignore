@@ -1,0 +1,22 @@
+# Environments
+.venv/
+venv/
+.venv-1/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data & artifacts (keep small sample CSVs tracked explicitly if needed)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+
+# Secrets & OS/IDE
+.env
+.vscode/
+.DS_Store
+Thumbs.db
